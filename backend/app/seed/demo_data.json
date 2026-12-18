@@ -1,0 +1,6850 @@
+{
+ "_source": "Snapshot of frontend/src/lib/data.ts (Phase 2) exported verbatim by executing the original module.",
+ "today": "2026-12-15",
+ "pods": [
+  "Pod Atlas",
+  "Pod Beacon",
+  "Pod Cedar",
+  "Pod Delta"
+ ],
+ "shiftTimes": {
+  "Morning": {
+   "start": "06:00",
+   "end": "14:00"
+  },
+  "General": {
+   "start": "09:00",
+   "end": "18:00"
+  },
+  "Evening": {
+   "start": "14:00",
+   "end": "22:00"
+  },
+  "Night": {
+   "start": "22:00",
+   "end": "06:00"
+  }
+ },
+ "brands": [
+  {
+   "id": "b1",
+   "name": "Northwind Telecom",
+   "code": "NWT",
+   "color": "chart-1",
+   "active": true,
+   "region": "North America",
+   "description": "Consumer and SMB telecom support across voice, chat and email."
+  },
+  {
+   "id": "b2",
+   "name": "Lumen Bank",
+   "code": "LMB",
+   "color": "chart-2",
+   "active": true,
+   "region": "UK & Ireland",
+   "description": "Retail banking operations including cards, fraud and onboarding."
+  },
+  {
+   "id": "b3",
+   "name": "Aster Health",
+   "code": "AST",
+   "color": "chart-3",
+   "active": true,
+   "region": "North America",
+   "description": "Patient access, scheduling and claims processing for a hospital network."
+  },
+  {
+   "id": "b4",
+   "name": "Veridian Retail",
+   "code": "VRD",
+   "color": "chart-4",
+   "active": true,
+   "region": "EMEA",
+   "description": "E-commerce order care, returns and marketplace seller support."
+  },
+  {
+   "id": "b5",
+   "name": "Orbit Travel",
+   "code": "ORB",
+   "color": "chart-5",
+   "active": false,
+   "region": "APAC",
+   "description": "Reservations desk — paused pending contract renewal in Q1."
+  }
+ ],
+ "processes": [
+  {
+   "id": "p1",
+   "brandId": "b1",
+   "name": "Customer Support",
+   "active": true,
+   "required": 3,
+   "sla": "80/20"
+  },
+  {
+   "id": "p2",
+   "brandId": "b1",
+   "name": "Technical Support",
+   "active": true,
+   "required": 2,
+   "sla": "80/30"
+  },
+  {
+   "id": "p3",
+   "brandId": "b1",
+   "name": "Billing",
+   "active": true,
+   "required": 1,
+   "sla": "90/60"
+  },
+  {
+   "id": "p4",
+   "brandId": "b2",
+   "name": "Card Services",
+   "active": true,
+   "required": 2,
+   "sla": "85/20"
+  },
+  {
+   "id": "p5",
+   "brandId": "b2",
+   "name": "Fraud Review",
+   "active": true,
+   "required": 2,
+   "sla": "95/15"
+  },
+  {
+   "id": "p6",
+   "brandId": "b2",
+   "name": "KYC Onboarding",
+   "active": true,
+   "required": 1,
+   "sla": "24h TAT"
+  },
+  {
+   "id": "p7",
+   "brandId": "b3",
+   "name": "Patient Scheduling",
+   "active": true,
+   "required": 2,
+   "sla": "80/30"
+  },
+  {
+   "id": "p8",
+   "brandId": "b3",
+   "name": "Claims Processing",
+   "active": true,
+   "required": 1,
+   "sla": "48h TAT"
+  },
+  {
+   "id": "p9",
+   "brandId": "b4",
+   "name": "Order Support",
+   "active": true,
+   "required": 2,
+   "sla": "80/20"
+  },
+  {
+   "id": "p10",
+   "brandId": "b4",
+   "name": "Returns & Refunds",
+   "active": false,
+   "required": 1,
+   "sla": "24h TAT"
+  },
+  {
+   "id": "p11",
+   "brandId": "b5",
+   "name": "Reservations",
+   "active": false,
+   "required": 2,
+   "sla": "80/20"
+  }
+ ],
+ "employees": [
+  {
+   "id": "e1",
+   "empId": "RF-1040",
+   "name": "Priya Raman",
+   "designation": "Team Lead",
+   "pod": "Pod Atlas",
+   "assignments": [
+    {
+     "brandId": "b1",
+     "processId": "p1"
+    },
+    {
+     "brandId": "b1",
+     "processId": "p3"
+    }
+   ],
+   "status": "Active",
+   "availability": "Full-time",
+   "email": "priya.raman@rosterflow.io",
+   "phone": "+1 (415) 555-1200",
+   "location": "Austin, TX",
+   "joined": "2019-01-10",
+   "skills": [
+    "Escalations",
+    "Coaching",
+    "Billing disputes"
+   ],
+   "contractHours": 40,
+   "tone": 0,
+   "compOff": 2,
+   "annualBalance": 12,
+   "homeBrandId": "b1",
+   "authorizedBrandIds": [
+    "b1"
+   ],
+   "qualifiedProcessIds": [
+    "p1",
+    "p3"
+   ],
+   "podId": "pod-1"
+  },
+  {
+   "id": "e2",
+   "empId": "RF-1047",
+   "name": "Marcus Chen",
+   "designation": "Senior Associate",
+   "pod": "Pod Atlas",
+   "assignments": [
+    {
+     "brandId": "b1",
+     "processId": "p2"
+    },
+    {
+     "brandId": "b1",
+     "processId": "p1"
+    }
+   ],
+   "status": "Active",
+   "availability": "Full-time",
+   "email": "marcus.chen@rosterflow.io",
+   "phone": "+1 (415) 555-1237",
+   "location": "Manchester, UK",
+   "joined": "2020-02-11",
+   "skills": [
+    "Network diagnostics",
+    "Tier 2"
+   ],
+   "contractHours": 40,
+   "tone": 1,
+   "compOff": 0,
+   "annualBalance": 8,
+   "homeBrandId": "b1",
+   "authorizedBrandIds": [
+    "b1"
+   ],
+   "qualifiedProcessIds": [
+    "p2",
+    "p1"
+   ],
+   "podId": "pod-1"
+  },
+  {
+   "id": "e3",
+   "empId": "RF-1054",
+   "name": "Aisha Patel",
+   "designation": "Associate",
+   "pod": "Pod Beacon",
+   "assignments": [
+    {
+     "brandId": "b2",
+     "processId": "p4"
+    },
+    {
+     "brandId": "b2",
+     "processId": "p6"
+    }
+   ],
+   "status": "Active",
+   "availability": "Full-time",
+   "email": "aisha.patel@rosterflow.io",
+   "phone": "+1 (415) 555-1274",
+   "location": "Toronto, ON",
+   "joined": "2021-03-12",
+   "skills": [
+    "Card disputes",
+    "KYC"
+   ],
+   "contractHours": 40,
+   "tone": 2,
+   "compOff": 1,
+   "annualBalance": 14,
+   "homeBrandId": "b2",
+   "authorizedBrandIds": [
+    "b2"
+   ],
+   "qualifiedProcessIds": [
+    "p4",
+    "p6"
+   ],
+   "podId": "pod-2"
+  },
+  {
+   "id": "e4",
+   "empId": "RF-1061",
+   "name": "Daniel Okafor",
+   "designation": "Fraud Analyst",
+   "pod": "Pod Beacon",
+   "assignments": [
+    {
+     "brandId": "b2",
+     "processId": "p5"
+    }
+   ],
+   "status": "Active",
+   "availability": "No nights",
+   "email": "daniel.okafor@rosterflow.io",
+   "phone": "+1 (415) 555-1311",
+   "location": "Austin, TX",
+   "joined": "2022-04-13",
+   "skills": [
+    "AML",
+    "Chargebacks",
+    "Case review"
+   ],
+   "contractHours": 40,
+   "tone": 3,
+   "compOff": 3,
+   "annualBalance": 6,
+   "homeBrandId": "b2",
+   "authorizedBrandIds": [
+    "b2"
+   ],
+   "qualifiedProcessIds": [
+    "p5"
+   ],
+   "podId": "pod-2"
+  },
+  {
+   "id": "e5",
+   "empId": "RF-1068",
+   "name": "Sofia Martins",
+   "designation": "Associate",
+   "pod": "Pod Cedar",
+   "assignments": [
+    {
+     "brandId": "b3",
+     "processId": "p7"
+    },
+    {
+     "brandId": "b3",
+     "processId": "p8"
+    }
+   ],
+   "status": "Active",
+   "availability": "Full-time",
+   "email": "sofia.martins@rosterflow.io",
+   "phone": "+1 (415) 555-1348",
+   "location": "Manchester, UK",
+   "joined": "2023-05-14",
+   "skills": [
+    "EHR scheduling",
+    "Spanish"
+   ],
+   "contractHours": 40,
+   "tone": 4,
+   "compOff": 0,
+   "annualBalance": 10,
+   "homeBrandId": "b3",
+   "authorizedBrandIds": [
+    "b3"
+   ],
+   "qualifiedProcessIds": [
+    "p7",
+    "p8"
+   ],
+   "podId": "pod-3"
+  },
+  {
+   "id": "e6",
+   "empId": "RF-1075",
+   "name": "Liam Novak",
+   "designation": "Associate",
+   "pod": "Pod Atlas",
+   "assignments": [
+    {
+     "brandId": "b1",
+     "processId": "p1"
+    }
+   ],
+   "status": "Active",
+   "availability": "Part-time",
+   "email": "liam.novak@rosterflow.io",
+   "phone": "+1 (415) 555-1385",
+   "location": "Toronto, ON",
+   "joined": "2024-06-15",
+   "skills": [
+    "Chat support"
+   ],
+   "contractHours": 24,
+   "tone": 0,
+   "compOff": 1,
+   "annualBalance": 15,
+   "homeBrandId": "b1",
+   "authorizedBrandIds": [
+    "b1"
+   ],
+   "qualifiedProcessIds": [
+    "p1"
+   ],
+   "podId": "pod-1"
+  },
+  {
+   "id": "e7",
+   "empId": "RF-1082",
+   "name": "Hana Sato",
+   "designation": "Senior Associate",
+   "pod": "Pod Delta",
+   "assignments": [
+    {
+     "brandId": "b4",
+     "processId": "p9"
+    },
+    {
+     "brandId": "b1",
+     "processId": "p1"
+    }
+   ],
+   "status": "Active",
+   "availability": "Full-time",
+   "email": "hana.sato@rosterflow.io",
+   "phone": "+1 (415) 555-1422",
+   "location": "Austin, TX",
+   "joined": "2019-07-16",
+   "skills": [
+    "Marketplace",
+    "Japanese"
+   ],
+   "contractHours": 40,
+   "tone": 1,
+   "compOff": 2,
+   "annualBalance": 9,
+   "homeBrandId": "b4",
+   "authorizedBrandIds": [
+    "b4",
+    "b1"
+   ],
+   "qualifiedProcessIds": [
+    "p9",
+    "p1"
+   ],
+   "podId": "pod-4"
+  },
+  {
+   "id": "e8",
+   "empId": "RF-1089",
+   "name": "Ethan Brooks",
+   "designation": "Associate",
+   "pod": "Pod Beacon",
+   "assignments": [
+    {
+     "brandId": "b2",
+     "processId": "p4"
+    }
+   ],
+   "status": "Probation",
+   "availability": "Weekdays only",
+   "email": "ethan.brooks@rosterflow.io",
+   "phone": "+1 (415) 555-1459",
+   "location": "Manchester, UK",
+   "joined": "2020-08-17",
+   "skills": [
+    "Card activation"
+   ],
+   "contractHours": 40,
+   "tone": 2,
+   "compOff": 0,
+   "annualBalance": 18,
+   "homeBrandId": "b2",
+   "authorizedBrandIds": [
+    "b2"
+   ],
+   "qualifiedProcessIds": [
+    "p4"
+   ],
+   "podId": "pod-2"
+  },
+  {
+   "id": "e9",
+   "empId": "RF-1096",
+   "name": "Ravi Kumar",
+   "designation": "Quality Analyst",
+   "pod": "Pod Cedar",
+   "assignments": [
+    {
+     "brandId": "b3",
+     "processId": "p8"
+    },
+    {
+     "brandId": "b2",
+     "processId": "p6"
+    }
+   ],
+   "status": "Active",
+   "availability": "Full-time",
+   "email": "ravi.kumar@rosterflow.io",
+   "phone": "+1 (415) 555-1496",
+   "location": "Toronto, ON",
+   "joined": "2021-09-18",
+   "skills": [
+    "Claims audit",
+    "QA scoring"
+   ],
+   "contractHours": 40,
+   "tone": 3,
+   "compOff": 1,
+   "annualBalance": 11,
+   "homeBrandId": "b3",
+   "authorizedBrandIds": [
+    "b3",
+    "b2"
+   ],
+   "qualifiedProcessIds": [
+    "p8",
+    "p6"
+   ],
+   "podId": "pod-3"
+  },
+  {
+   "id": "e10",
+   "empId": "RF-1103",
+   "name": "Grace Liu",
+   "designation": "Associate",
+   "pod": "Pod Delta",
+   "assignments": [
+    {
+     "brandId": "b4",
+     "processId": "p9"
+    }
+   ],
+   "status": "Active",
+   "availability": "Full-time",
+   "email": "grace.liu@rosterflow.io",
+   "phone": "+1 (415) 555-1533",
+   "location": "Austin, TX",
+   "joined": "2022-01-10",
+   "skills": [
+    "Order tracking",
+    "Mandarin"
+   ],
+   "contractHours": 40,
+   "tone": 4,
+   "compOff": 0,
+   "annualBalance": 13,
+   "homeBrandId": "b4",
+   "authorizedBrandIds": [
+    "b4"
+   ],
+   "qualifiedProcessIds": [
+    "p9"
+   ],
+   "podId": "pod-4"
+  },
+  {
+   "id": "e11",
+   "empId": "RF-1110",
+   "name": "Omar Haddad",
+   "designation": "Senior Associate",
+   "pod": "Pod Atlas",
+   "assignments": [
+    {
+     "brandId": "b1",
+     "processId": "p2"
+    }
+   ],
+   "status": "Active",
+   "availability": "Full-time",
+   "email": "omar.haddad@rosterflow.io",
+   "phone": "+1 (415) 555-1570",
+   "location": "Manchester, UK",
+   "joined": "2023-02-11",
+   "skills": [
+    "Fiber provisioning",
+    "Tier 2"
+   ],
+   "contractHours": 40,
+   "tone": 0,
+   "compOff": 4,
+   "annualBalance": 7,
+   "homeBrandId": "b1",
+   "authorizedBrandIds": [
+    "b1"
+   ],
+   "qualifiedProcessIds": [
+    "p2"
+   ],
+   "podId": "pod-1"
+  },
+  {
+   "id": "e12",
+   "empId": "RF-1117",
+   "name": "Chloe Dubois",
+   "designation": "Associate",
+   "pod": "Pod Cedar",
+   "assignments": [
+    {
+     "brandId": "b3",
+     "processId": "p7"
+    }
+   ],
+   "status": "Active",
+   "availability": "No nights",
+   "email": "chloe.dubois@rosterflow.io",
+   "phone": "+1 (415) 555-1607",
+   "location": "Toronto, ON",
+   "joined": "2024-03-12",
+   "skills": [
+    "French",
+    "Patient intake"
+   ],
+   "contractHours": 40,
+   "tone": 1,
+   "compOff": 1,
+   "annualBalance": 16,
+   "homeBrandId": "b3",
+   "authorizedBrandIds": [
+    "b3"
+   ],
+   "qualifiedProcessIds": [
+    "p7"
+   ],
+   "podId": "pod-3"
+  },
+  {
+   "id": "e13",
+   "empId": "RF-1124",
+   "name": "Noah Fischer",
+   "designation": "Fraud Analyst",
+   "pod": "Pod Beacon",
+   "assignments": [
+    {
+     "brandId": "b2",
+     "processId": "p5"
+    },
+    {
+     "brandId": "b2",
+     "processId": "p4"
+    }
+   ],
+   "status": "Active",
+   "availability": "Full-time",
+   "email": "noah.fischer@rosterflow.io",
+   "phone": "+1 (415) 555-1644",
+   "location": "Austin, TX",
+   "joined": "2019-04-13",
+   "skills": [
+    "Fraud rules",
+    "AML"
+   ],
+   "contractHours": 40,
+   "tone": 2,
+   "compOff": 0,
+   "annualBalance": 12,
+   "homeBrandId": "b2",
+   "authorizedBrandIds": [
+    "b2"
+   ],
+   "qualifiedProcessIds": [
+    "p5",
+    "p4"
+   ],
+   "podId": "pod-2"
+  },
+  {
+   "id": "e14",
+   "empId": "RF-1131",
+   "name": "Isabella Rossi",
+   "designation": "Associate",
+   "pod": "Pod Delta",
+   "assignments": [
+    {
+     "brandId": "b4",
+     "processId": "p9"
+    },
+    {
+     "brandId": "b4",
+     "processId": "p10"
+    }
+   ],
+   "status": "Active",
+   "availability": "Full-time",
+   "email": "isabella.rossi@rosterflow.io",
+   "phone": "+1 (415) 555-1681",
+   "location": "Manchester, UK",
+   "joined": "2020-05-14",
+   "skills": [
+    "Returns",
+    "Italian"
+   ],
+   "contractHours": 40,
+   "tone": 3,
+   "compOff": 2,
+   "annualBalance": 10,
+   "homeBrandId": "b4",
+   "authorizedBrandIds": [
+    "b4"
+   ],
+   "qualifiedProcessIds": [
+    "p9",
+    "p10"
+   ],
+   "podId": "pod-4"
+  },
+  {
+   "id": "e15",
+   "empId": "RF-1138",
+   "name": "Kwame Mensah",
+   "designation": "Associate",
+   "pod": "Pod Atlas",
+   "assignments": [
+    {
+     "brandId": "b1",
+     "processId": "p1"
+    },
+    {
+     "brandId": "b1",
+     "processId": "p3"
+    }
+   ],
+   "status": "Active",
+   "availability": "Full-time",
+   "email": "kwame.mensah@rosterflow.io",
+   "phone": "+1 (415) 555-1718",
+   "location": "Toronto, ON",
+   "joined": "2021-06-15",
+   "skills": [
+    "Billing",
+    "Retention"
+   ],
+   "contractHours": 40,
+   "tone": 4,
+   "compOff": 1,
+   "annualBalance": 14,
+   "homeBrandId": "b1",
+   "authorizedBrandIds": [
+    "b1"
+   ],
+   "qualifiedProcessIds": [
+    "p1",
+    "p3"
+   ],
+   "podId": "pod-1"
+  },
+  {
+   "id": "e16",
+   "empId": "RF-1145",
+   "name": "Elena Petrova",
+   "designation": "Team Lead",
+   "pod": "Pod Beacon",
+   "assignments": [
+    {
+     "brandId": "b2",
+     "processId": "p5"
+    },
+    {
+     "brandId": "b2",
+     "processId": "p6"
+    }
+   ],
+   "status": "Active",
+   "availability": "Weekdays only",
+   "email": "elena.petrova@rosterflow.io",
+   "phone": "+1 (415) 555-1755",
+   "location": "Austin, TX",
+   "joined": "2022-07-16",
+   "skills": [
+    "Workforce planning",
+    "Coaching"
+   ],
+   "contractHours": 40,
+   "tone": 0,
+   "compOff": 0,
+   "annualBalance": 9,
+   "homeBrandId": "b2",
+   "authorizedBrandIds": [
+    "b2"
+   ],
+   "qualifiedProcessIds": [
+    "p5",
+    "p6"
+   ],
+   "podId": "pod-2"
+  },
+  {
+   "id": "e17",
+   "empId": "RF-1152",
+   "name": "Mateo García",
+   "designation": "Associate",
+   "pod": "Pod Cedar",
+   "assignments": [
+    {
+     "brandId": "b3",
+     "processId": "p7"
+    },
+    {
+     "brandId": "b1",
+     "processId": "p1"
+    }
+   ],
+   "status": "Active",
+   "availability": "Full-time",
+   "email": "mateo.garcía@rosterflow.io",
+   "phone": "+1 (415) 555-1792",
+   "location": "Manchester, UK",
+   "joined": "2023-08-17",
+   "skills": [
+    "Spanish",
+    "Scheduling"
+   ],
+   "contractHours": 40,
+   "tone": 1,
+   "compOff": 3,
+   "annualBalance": 11,
+   "homeBrandId": "b3",
+   "authorizedBrandIds": [
+    "b3",
+    "b1"
+   ],
+   "qualifiedProcessIds": [
+    "p7",
+    "p1"
+   ],
+   "podId": "pod-3"
+  },
+  {
+   "id": "e18",
+   "empId": "RF-1159",
+   "name": "Yuki Tanaka",
+   "designation": "Associate",
+   "pod": "Pod Delta",
+   "assignments": [
+    {
+     "brandId": "b4",
+     "processId": "p9"
+    }
+   ],
+   "status": "Active",
+   "availability": "Part-time",
+   "email": "yuki.tanaka@rosterflow.io",
+   "phone": "+1 (415) 555-1829",
+   "location": "Toronto, ON",
+   "joined": "2024-09-18",
+   "skills": [
+    "Japanese",
+    "Chat"
+   ],
+   "contractHours": 24,
+   "tone": 2,
+   "compOff": 1,
+   "annualBalance": 17,
+   "homeBrandId": "b4",
+   "authorizedBrandIds": [
+    "b4"
+   ],
+   "qualifiedProcessIds": [
+    "p9"
+   ],
+   "podId": "pod-4"
+  }
+ ],
+ "timeOff": [
+  {
+   "id": "l1",
+   "employeeId": "e1",
+   "start": "2026-12-16",
+   "end": "2026-12-17",
+   "type": "Annual",
+   "status": "Approved",
+   "reason": "Family wedding in Chennai.",
+   "requestedOn": "2026-11-28",
+   "history": [
+    {
+     "at": "2026-11-28",
+     "by": "Priya Raman",
+     "action": "Requested"
+    },
+    {
+     "at": "2026-11-30",
+     "by": "Jordan Ellis",
+     "action": "Approved"
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "employeeId": "e2",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "type": "Sick",
+   "status": "Pending",
+   "reason": "Medical appointment — follow-up consultation.",
+   "requestedOn": "2026-12-14",
+   "history": [
+    {
+     "at": "2026-12-14",
+     "by": "Marcus Chen",
+     "action": "Requested"
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "employeeId": "e3",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "type": "Comp-off",
+   "status": "Approved",
+   "reason": "Comp-off for Dec 6 weekend coverage.",
+   "requestedOn": "2026-12-08",
+   "history": [
+    {
+     "at": "2026-12-08",
+     "by": "Aisha Patel",
+     "action": "Requested"
+    },
+    {
+     "at": "2026-12-09",
+     "by": "Elena Petrova",
+     "action": "Approved"
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "employeeId": "e4",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "type": "Unavailable",
+   "status": "Approved",
+   "reason": "Certification exam (CAMS).",
+   "requestedOn": "2026-12-01",
+   "history": [
+    {
+     "at": "2026-12-01",
+     "by": "Daniel Okafor",
+     "action": "Marked unavailable"
+    },
+    {
+     "at": "2026-12-02",
+     "by": "Elena Petrova",
+     "action": "Acknowledged"
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "employeeId": "e5",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "type": "Annual",
+   "status": "Pending",
+   "reason": "Holiday travel to Lisbon.",
+   "requestedOn": "2026-12-10",
+   "history": [
+    {
+     "at": "2026-12-10",
+     "by": "Sofia Martins",
+     "action": "Requested"
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "employeeId": "e6",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "type": "Casual",
+   "status": "Pending",
+   "reason": "Home repair — contractor visit.",
+   "requestedOn": "2026-12-13",
+   "history": [
+    {
+     "at": "2026-12-13",
+     "by": "Liam Novak",
+     "action": "Requested"
+    }
+   ]
+  },
+  {
+   "id": "l7",
+   "employeeId": "e8",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "type": "Annual",
+   "status": "Rejected",
+   "reason": "Personal errand.",
+   "requestedOn": "2026-12-11",
+   "history": [
+    {
+     "at": "2026-12-11",
+     "by": "Ethan Brooks",
+     "action": "Requested"
+    },
+    {
+     "at": "2026-12-11",
+     "by": "Elena Petrova",
+     "action": "Rejected — Card Services below minimum coverage"
+    }
+   ]
+  },
+  {
+   "id": "l8",
+   "employeeId": "e7",
+   "start": "2026-12-09",
+   "end": "2026-12-10",
+   "type": "Sick",
+   "status": "Approved",
+   "reason": "Seasonal flu.",
+   "requestedOn": "2026-12-09",
+   "history": [
+    {
+     "at": "2026-12-09",
+     "by": "Hana Sato",
+     "action": "Requested"
+    },
+    {
+     "at": "2026-12-09",
+     "by": "Jordan Ellis",
+     "action": "Approved"
+    }
+   ]
+  },
+  {
+   "id": "l9",
+   "employeeId": "e9",
+   "start": "2026-12-24",
+   "end": "2026-12-26",
+   "type": "Annual",
+   "status": "Pending",
+   "reason": "Christmas with family.",
+   "requestedOn": "2026-12-12",
+   "history": [
+    {
+     "at": "2026-12-12",
+     "by": "Ravi Kumar",
+     "action": "Requested"
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "employeeId": "e14",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "type": "Casual",
+   "status": "Pending",
+   "reason": "Child school event.",
+   "requestedOn": "2026-12-14",
+   "history": [
+    {
+     "at": "2026-12-14",
+     "by": "Isabella Rossi",
+     "action": "Requested"
+    }
+   ]
+  }
+ ],
+ "shifts": [
+  {
+   "id": "s1",
+   "employeeId": "e1",
+   "date": "2026-11-30",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s2",
+   "employeeId": "e1",
+   "date": "2026-12-01",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s3",
+   "employeeId": "e1",
+   "date": "2026-12-02",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Published"
+  },
+  {
+   "id": "s4",
+   "employeeId": "e1",
+   "date": "2026-12-03",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s5",
+   "employeeId": "e1",
+   "date": "2026-12-04",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s6",
+   "employeeId": "e2",
+   "date": "2026-12-01",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s7",
+   "employeeId": "e2",
+   "date": "2026-12-02",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s8",
+   "employeeId": "e2",
+   "date": "2026-12-03",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s9",
+   "employeeId": "e2",
+   "date": "2026-12-04",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s10",
+   "employeeId": "e2",
+   "date": "2026-12-05",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s11",
+   "employeeId": "e3",
+   "date": "2026-12-02",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Published"
+  },
+  {
+   "id": "s12",
+   "employeeId": "e3",
+   "date": "2026-12-03",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s13",
+   "employeeId": "e3",
+   "date": "2026-12-04",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s14",
+   "employeeId": "e3",
+   "date": "2026-12-05",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Published"
+  },
+  {
+   "id": "s15",
+   "employeeId": "e3",
+   "date": "2026-12-06",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s16",
+   "employeeId": "e4",
+   "date": "2026-11-30",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s17",
+   "employeeId": "e4",
+   "date": "2026-12-03",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s18",
+   "employeeId": "e4",
+   "date": "2026-12-04",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s19",
+   "employeeId": "e4",
+   "date": "2026-12-05",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s20",
+   "employeeId": "e4",
+   "date": "2026-12-06",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s21",
+   "employeeId": "e5",
+   "date": "2026-11-30",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s22",
+   "employeeId": "e5",
+   "date": "2026-12-01",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s23",
+   "employeeId": "e5",
+   "date": "2026-12-04",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s24",
+   "employeeId": "e5",
+   "date": "2026-12-05",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Published"
+  },
+  {
+   "id": "s25",
+   "employeeId": "e5",
+   "date": "2026-12-06",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s26",
+   "employeeId": "e6",
+   "date": "2026-11-30",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s27",
+   "employeeId": "e6",
+   "date": "2026-12-01",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s28",
+   "employeeId": "e6",
+   "date": "2026-12-02",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s29",
+   "employeeId": "e7",
+   "date": "2026-11-30",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s30",
+   "employeeId": "e7",
+   "date": "2026-12-01",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s31",
+   "employeeId": "e7",
+   "date": "2026-12-02",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s32",
+   "employeeId": "e7",
+   "date": "2026-12-03",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s33",
+   "employeeId": "e7",
+   "date": "2026-12-06",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s34",
+   "employeeId": "e8",
+   "date": "2026-11-30",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s35",
+   "employeeId": "e8",
+   "date": "2026-12-01",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s36",
+   "employeeId": "e8",
+   "date": "2026-12-02",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s37",
+   "employeeId": "e8",
+   "date": "2026-12-03",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s38",
+   "employeeId": "e8",
+   "date": "2026-12-04",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s39",
+   "employeeId": "e9",
+   "date": "2026-12-01",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Published"
+  },
+  {
+   "id": "s40",
+   "employeeId": "e9",
+   "date": "2026-12-02",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Published"
+  },
+  {
+   "id": "s41",
+   "employeeId": "e9",
+   "date": "2026-12-03",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Published"
+  },
+  {
+   "id": "s42",
+   "employeeId": "e9",
+   "date": "2026-12-04",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Published"
+  },
+  {
+   "id": "s43",
+   "employeeId": "e9",
+   "date": "2026-12-05",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Published"
+  },
+  {
+   "id": "s44",
+   "employeeId": "e10",
+   "date": "2026-12-02",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s45",
+   "employeeId": "e10",
+   "date": "2026-12-03",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s46",
+   "employeeId": "e10",
+   "date": "2026-12-04",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s47",
+   "employeeId": "e10",
+   "date": "2026-12-05",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s48",
+   "employeeId": "e10",
+   "date": "2026-12-06",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s49",
+   "employeeId": "e11",
+   "date": "2026-11-30",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s50",
+   "employeeId": "e11",
+   "date": "2026-12-03",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s51",
+   "employeeId": "e11",
+   "date": "2026-12-04",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s52",
+   "employeeId": "e11",
+   "date": "2026-12-05",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s53",
+   "employeeId": "e11",
+   "date": "2026-12-06",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s54",
+   "employeeId": "e12",
+   "date": "2026-11-30",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s55",
+   "employeeId": "e12",
+   "date": "2026-12-01",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s56",
+   "employeeId": "e12",
+   "date": "2026-12-04",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s57",
+   "employeeId": "e12",
+   "date": "2026-12-05",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s58",
+   "employeeId": "e12",
+   "date": "2026-12-06",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s59",
+   "employeeId": "e13",
+   "date": "2026-11-30",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s60",
+   "employeeId": "e13",
+   "date": "2026-12-01",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s61",
+   "employeeId": "e13",
+   "date": "2026-12-02",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s62",
+   "employeeId": "e13",
+   "date": "2026-12-05",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s63",
+   "employeeId": "e13",
+   "date": "2026-12-06",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s64",
+   "employeeId": "e14",
+   "date": "2026-11-30",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s65",
+   "employeeId": "e14",
+   "date": "2026-12-01",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s66",
+   "employeeId": "e14",
+   "date": "2026-12-02",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p10",
+   "status": "Published"
+  },
+  {
+   "id": "s67",
+   "employeeId": "e14",
+   "date": "2026-12-03",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s68",
+   "employeeId": "e14",
+   "date": "2026-12-06",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s69",
+   "employeeId": "e15",
+   "date": "2026-11-30",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s70",
+   "employeeId": "e15",
+   "date": "2026-12-01",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s71",
+   "employeeId": "e15",
+   "date": "2026-12-02",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Published"
+  },
+  {
+   "id": "s72",
+   "employeeId": "e15",
+   "date": "2026-12-03",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s73",
+   "employeeId": "e15",
+   "date": "2026-12-04",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s74",
+   "employeeId": "e16",
+   "date": "2026-11-30",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s75",
+   "employeeId": "e16",
+   "date": "2026-12-01",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s76",
+   "employeeId": "e16",
+   "date": "2026-12-02",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Published"
+  },
+  {
+   "id": "s77",
+   "employeeId": "e16",
+   "date": "2026-12-03",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s78",
+   "employeeId": "e16",
+   "date": "2026-12-04",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s79",
+   "employeeId": "e17",
+   "date": "2026-12-02",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s80",
+   "employeeId": "e17",
+   "date": "2026-12-03",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s81",
+   "employeeId": "e17",
+   "date": "2026-12-04",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s82",
+   "employeeId": "e17",
+   "date": "2026-12-05",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s83",
+   "employeeId": "e17",
+   "date": "2026-12-06",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s84",
+   "employeeId": "e18",
+   "date": "2026-11-30",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s85",
+   "employeeId": "e18",
+   "date": "2026-12-03",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s86",
+   "employeeId": "e18",
+   "date": "2026-12-04",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s87",
+   "employeeId": "e1",
+   "date": "2026-12-08",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s88",
+   "employeeId": "e1",
+   "date": "2026-12-09",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Published"
+  },
+  {
+   "id": "s89",
+   "employeeId": "e1",
+   "date": "2026-12-10",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s90",
+   "employeeId": "e1",
+   "date": "2026-12-11",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s91",
+   "employeeId": "e1",
+   "date": "2026-12-12",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Published"
+  },
+  {
+   "id": "s92",
+   "employeeId": "e2",
+   "date": "2026-12-09",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s93",
+   "employeeId": "e2",
+   "date": "2026-12-10",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s94",
+   "employeeId": "e2",
+   "date": "2026-12-11",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s95",
+   "employeeId": "e2",
+   "date": "2026-12-12",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s96",
+   "employeeId": "e2",
+   "date": "2026-12-13",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s97",
+   "employeeId": "e3",
+   "date": "2026-12-07",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s98",
+   "employeeId": "e3",
+   "date": "2026-12-10",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s99",
+   "employeeId": "e3",
+   "date": "2026-12-11",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s100",
+   "employeeId": "e3",
+   "date": "2026-12-12",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Published"
+  },
+  {
+   "id": "s101",
+   "employeeId": "e3",
+   "date": "2026-12-13",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s102",
+   "employeeId": "e4",
+   "date": "2026-12-07",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s103",
+   "employeeId": "e4",
+   "date": "2026-12-08",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s104",
+   "employeeId": "e4",
+   "date": "2026-12-11",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s105",
+   "employeeId": "e4",
+   "date": "2026-12-12",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s106",
+   "employeeId": "e4",
+   "date": "2026-12-13",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s107",
+   "employeeId": "e5",
+   "date": "2026-12-07",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s108",
+   "employeeId": "e5",
+   "date": "2026-12-08",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s109",
+   "employeeId": "e5",
+   "date": "2026-12-09",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Published"
+  },
+  {
+   "id": "s110",
+   "employeeId": "e5",
+   "date": "2026-12-12",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Published"
+  },
+  {
+   "id": "s111",
+   "employeeId": "e5",
+   "date": "2026-12-13",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s112",
+   "employeeId": "e6",
+   "date": "2026-12-07",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s113",
+   "employeeId": "e6",
+   "date": "2026-12-08",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s114",
+   "employeeId": "e6",
+   "date": "2026-12-09",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s115",
+   "employeeId": "e7",
+   "date": "2026-12-07",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s116",
+   "employeeId": "e7",
+   "date": "2026-12-08",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s117",
+   "employeeId": "e7",
+   "date": "2026-12-11",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s118",
+   "employeeId": "e8",
+   "date": "2026-12-07",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s119",
+   "employeeId": "e8",
+   "date": "2026-12-08",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s120",
+   "employeeId": "e8",
+   "date": "2026-12-09",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s121",
+   "employeeId": "e8",
+   "date": "2026-12-10",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s122",
+   "employeeId": "e8",
+   "date": "2026-12-11",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s123",
+   "employeeId": "e9",
+   "date": "2026-12-09",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Published"
+  },
+  {
+   "id": "s124",
+   "employeeId": "e9",
+   "date": "2026-12-10",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Published"
+  },
+  {
+   "id": "s125",
+   "employeeId": "e9",
+   "date": "2026-12-11",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Published"
+  },
+  {
+   "id": "s126",
+   "employeeId": "e9",
+   "date": "2026-12-12",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Published"
+  },
+  {
+   "id": "s127",
+   "employeeId": "e9",
+   "date": "2026-12-13",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Published"
+  },
+  {
+   "id": "s128",
+   "employeeId": "e10",
+   "date": "2026-12-07",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s129",
+   "employeeId": "e10",
+   "date": "2026-12-10",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s130",
+   "employeeId": "e10",
+   "date": "2026-12-11",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s131",
+   "employeeId": "e10",
+   "date": "2026-12-12",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s132",
+   "employeeId": "e10",
+   "date": "2026-12-13",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s133",
+   "employeeId": "e11",
+   "date": "2026-12-07",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s134",
+   "employeeId": "e11",
+   "date": "2026-12-08",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s135",
+   "employeeId": "e11",
+   "date": "2026-12-11",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s136",
+   "employeeId": "e11",
+   "date": "2026-12-12",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s137",
+   "employeeId": "e11",
+   "date": "2026-12-13",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Published"
+  },
+  {
+   "id": "s138",
+   "employeeId": "e12",
+   "date": "2026-12-07",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s139",
+   "employeeId": "e12",
+   "date": "2026-12-08",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s140",
+   "employeeId": "e12",
+   "date": "2026-12-09",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s141",
+   "employeeId": "e12",
+   "date": "2026-12-12",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s142",
+   "employeeId": "e12",
+   "date": "2026-12-13",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s143",
+   "employeeId": "e13",
+   "date": "2026-12-07",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s144",
+   "employeeId": "e13",
+   "date": "2026-12-08",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s145",
+   "employeeId": "e13",
+   "date": "2026-12-09",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Published"
+  },
+  {
+   "id": "s146",
+   "employeeId": "e13",
+   "date": "2026-12-10",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s147",
+   "employeeId": "e13",
+   "date": "2026-12-13",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s148",
+   "employeeId": "e14",
+   "date": "2026-12-07",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s149",
+   "employeeId": "e14",
+   "date": "2026-12-08",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s150",
+   "employeeId": "e14",
+   "date": "2026-12-09",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p10",
+   "status": "Published"
+  },
+  {
+   "id": "s151",
+   "employeeId": "e14",
+   "date": "2026-12-10",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s152",
+   "employeeId": "e14",
+   "date": "2026-12-11",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s153",
+   "employeeId": "e15",
+   "date": "2026-12-08",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s154",
+   "employeeId": "e15",
+   "date": "2026-12-09",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Published"
+  },
+  {
+   "id": "s155",
+   "employeeId": "e15",
+   "date": "2026-12-10",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s156",
+   "employeeId": "e15",
+   "date": "2026-12-11",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s157",
+   "employeeId": "e15",
+   "date": "2026-12-12",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Published"
+  },
+  {
+   "id": "s158",
+   "employeeId": "e16",
+   "date": "2026-12-07",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s159",
+   "employeeId": "e16",
+   "date": "2026-12-08",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s160",
+   "employeeId": "e16",
+   "date": "2026-12-09",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Published"
+  },
+  {
+   "id": "s161",
+   "employeeId": "e16",
+   "date": "2026-12-10",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s162",
+   "employeeId": "e16",
+   "date": "2026-12-11",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Published"
+  },
+  {
+   "id": "s163",
+   "employeeId": "e17",
+   "date": "2026-12-07",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s164",
+   "employeeId": "e17",
+   "date": "2026-12-10",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s165",
+   "employeeId": "e17",
+   "date": "2026-12-11",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s166",
+   "employeeId": "e17",
+   "date": "2026-12-12",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Published"
+  },
+  {
+   "id": "s167",
+   "employeeId": "e17",
+   "date": "2026-12-13",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Published"
+  },
+  {
+   "id": "s168",
+   "employeeId": "e18",
+   "date": "2026-12-07",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s169",
+   "employeeId": "e18",
+   "date": "2026-12-08",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s170",
+   "employeeId": "e18",
+   "date": "2026-12-11",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Published"
+  },
+  {
+   "id": "s171",
+   "employeeId": "e1",
+   "date": "2026-12-18",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s172",
+   "employeeId": "e1",
+   "date": "2026-12-19",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Draft"
+  },
+  {
+   "id": "s173",
+   "employeeId": "e1",
+   "date": "2026-12-20",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s174",
+   "employeeId": "e2",
+   "date": "2026-12-14",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s175",
+   "employeeId": "e2",
+   "date": "2026-12-17",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s176",
+   "employeeId": "e2",
+   "date": "2026-12-18",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s177",
+   "employeeId": "e2",
+   "date": "2026-12-19",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s178",
+   "employeeId": "e2",
+   "date": "2026-12-20",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s179",
+   "employeeId": "e3",
+   "date": "2026-12-14",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s180",
+   "employeeId": "e3",
+   "date": "2026-12-15",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s181",
+   "employeeId": "e3",
+   "date": "2026-12-19",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s182",
+   "employeeId": "e3",
+   "date": "2026-12-20",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s183",
+   "employeeId": "e4",
+   "date": "2026-12-14",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s184",
+   "employeeId": "e4",
+   "date": "2026-12-15",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s185",
+   "employeeId": "e4",
+   "date": "2026-12-16",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s186",
+   "employeeId": "e5",
+   "date": "2026-12-14",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s187",
+   "employeeId": "e5",
+   "date": "2026-12-15",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s188",
+   "employeeId": "e5",
+   "date": "2026-12-16",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s189",
+   "employeeId": "e5",
+   "date": "2026-12-17",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s190",
+   "employeeId": "e5",
+   "date": "2026-12-20",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s191",
+   "employeeId": "e6",
+   "date": "2026-12-14",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s192",
+   "employeeId": "e6",
+   "date": "2026-12-15",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s193",
+   "employeeId": "e6",
+   "date": "2026-12-16",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s194",
+   "employeeId": "e7",
+   "date": "2026-12-15",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s195",
+   "employeeId": "e7",
+   "date": "2026-12-16",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s196",
+   "employeeId": "e7",
+   "date": "2026-12-17",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s197",
+   "employeeId": "e7",
+   "date": "2026-12-18",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s198",
+   "employeeId": "e7",
+   "date": "2026-12-19",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s199",
+   "employeeId": "e8",
+   "date": "2026-12-14",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s200",
+   "employeeId": "e8",
+   "date": "2026-12-15",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s201",
+   "employeeId": "e8",
+   "date": "2026-12-16",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s202",
+   "employeeId": "e8",
+   "date": "2026-12-17",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s203",
+   "employeeId": "e8",
+   "date": "2026-12-18",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s204",
+   "employeeId": "e9",
+   "date": "2026-12-14",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s205",
+   "employeeId": "e9",
+   "date": "2026-12-17",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s206",
+   "employeeId": "e9",
+   "date": "2026-12-18",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s207",
+   "employeeId": "e9",
+   "date": "2026-12-19",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s208",
+   "employeeId": "e9",
+   "date": "2026-12-20",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s209",
+   "employeeId": "e10",
+   "date": "2026-12-14",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s210",
+   "employeeId": "e10",
+   "date": "2026-12-15",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s211",
+   "employeeId": "e10",
+   "date": "2026-12-18",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s212",
+   "employeeId": "e10",
+   "date": "2026-12-19",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s213",
+   "employeeId": "e10",
+   "date": "2026-12-20",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s214",
+   "employeeId": "e11",
+   "date": "2026-12-14",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s215",
+   "employeeId": "e11",
+   "date": "2026-12-15",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s216",
+   "employeeId": "e11",
+   "date": "2026-12-16",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s217",
+   "employeeId": "e11",
+   "date": "2026-12-19",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s218",
+   "employeeId": "e11",
+   "date": "2026-12-20",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s219",
+   "employeeId": "e12",
+   "date": "2026-12-14",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s220",
+   "employeeId": "e12",
+   "date": "2026-12-15",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s221",
+   "employeeId": "e12",
+   "date": "2026-12-16",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s222",
+   "employeeId": "e12",
+   "date": "2026-12-17",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s223",
+   "employeeId": "e12",
+   "date": "2026-12-20",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s224",
+   "employeeId": "e13",
+   "date": "2026-12-14",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s225",
+   "employeeId": "e13",
+   "date": "2026-12-15",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s226",
+   "employeeId": "e13",
+   "date": "2026-12-16",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s227",
+   "employeeId": "e13",
+   "date": "2026-12-17",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s228",
+   "employeeId": "e13",
+   "date": "2026-12-18",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s229",
+   "employeeId": "e14",
+   "date": "2026-12-15",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s230",
+   "employeeId": "e14",
+   "date": "2026-12-16",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p10",
+   "status": "Draft"
+  },
+  {
+   "id": "s231",
+   "employeeId": "e14",
+   "date": "2026-12-17",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s232",
+   "employeeId": "e14",
+   "date": "2026-12-18",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s233",
+   "employeeId": "e14",
+   "date": "2026-12-19",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p10",
+   "status": "Draft"
+  },
+  {
+   "id": "s234",
+   "employeeId": "e15",
+   "date": "2026-12-16",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Draft"
+  },
+  {
+   "id": "s235",
+   "employeeId": "e15",
+   "date": "2026-12-17",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s236",
+   "employeeId": "e15",
+   "date": "2026-12-18",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s237",
+   "employeeId": "e15",
+   "date": "2026-12-19",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Draft"
+  },
+  {
+   "id": "s238",
+   "employeeId": "e15",
+   "date": "2026-12-20",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s239",
+   "employeeId": "e16",
+   "date": "2026-12-14",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s240",
+   "employeeId": "e16",
+   "date": "2026-12-15",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s241",
+   "employeeId": "e16",
+   "date": "2026-12-16",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s242",
+   "employeeId": "e16",
+   "date": "2026-12-17",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s243",
+   "employeeId": "e16",
+   "date": "2026-12-18",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s244",
+   "employeeId": "e17",
+   "date": "2026-12-14",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s245",
+   "employeeId": "e17",
+   "date": "2026-12-15",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s246",
+   "employeeId": "e17",
+   "date": "2026-12-18",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s247",
+   "employeeId": "e17",
+   "date": "2026-12-19",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s248",
+   "employeeId": "e17",
+   "date": "2026-12-20",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s249",
+   "employeeId": "e18",
+   "date": "2026-12-14",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s250",
+   "employeeId": "e18",
+   "date": "2026-12-15",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s251",
+   "employeeId": "e18",
+   "date": "2026-12-16",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s252",
+   "employeeId": "e1",
+   "date": "2026-12-21",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s253",
+   "employeeId": "e1",
+   "date": "2026-12-24",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s254",
+   "employeeId": "e1",
+   "date": "2026-12-25",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s255",
+   "employeeId": "e1",
+   "date": "2026-12-26",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Draft"
+  },
+  {
+   "id": "s256",
+   "employeeId": "e1",
+   "date": "2026-12-27",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s257",
+   "employeeId": "e2",
+   "date": "2026-12-21",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s258",
+   "employeeId": "e2",
+   "date": "2026-12-22",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s259",
+   "employeeId": "e2",
+   "date": "2026-12-25",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s260",
+   "employeeId": "e2",
+   "date": "2026-12-26",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s261",
+   "employeeId": "e2",
+   "date": "2026-12-27",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s262",
+   "employeeId": "e3",
+   "date": "2026-12-21",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s263",
+   "employeeId": "e3",
+   "date": "2026-12-22",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s264",
+   "employeeId": "e3",
+   "date": "2026-12-23",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s265",
+   "employeeId": "e3",
+   "date": "2026-12-26",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s266",
+   "employeeId": "e3",
+   "date": "2026-12-27",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s267",
+   "employeeId": "e4",
+   "date": "2026-12-21",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s268",
+   "employeeId": "e4",
+   "date": "2026-12-22",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s269",
+   "employeeId": "e4",
+   "date": "2026-12-23",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s270",
+   "employeeId": "e4",
+   "date": "2026-12-24",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s271",
+   "employeeId": "e4",
+   "date": "2026-12-27",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s272",
+   "employeeId": "e5",
+   "date": "2026-12-21",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s273",
+   "employeeId": "e5",
+   "date": "2026-12-22",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s274",
+   "employeeId": "e5",
+   "date": "2026-12-23",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s275",
+   "employeeId": "e5",
+   "date": "2026-12-24",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s276",
+   "employeeId": "e5",
+   "date": "2026-12-25",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s277",
+   "employeeId": "e6",
+   "date": "2026-12-22",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s278",
+   "employeeId": "e6",
+   "date": "2026-12-23",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s279",
+   "employeeId": "e6",
+   "date": "2026-12-24",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s280",
+   "employeeId": "e7",
+   "date": "2026-12-23",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s281",
+   "employeeId": "e7",
+   "date": "2026-12-24",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s282",
+   "employeeId": "e7",
+   "date": "2026-12-25",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s283",
+   "employeeId": "e7",
+   "date": "2026-12-26",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s284",
+   "employeeId": "e7",
+   "date": "2026-12-27",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s285",
+   "employeeId": "e8",
+   "date": "2026-12-21",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s286",
+   "employeeId": "e8",
+   "date": "2026-12-22",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s287",
+   "employeeId": "e8",
+   "date": "2026-12-23",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s288",
+   "employeeId": "e8",
+   "date": "2026-12-24",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s289",
+   "employeeId": "e8",
+   "date": "2026-12-25",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s290",
+   "employeeId": "e9",
+   "date": "2026-12-21",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s291",
+   "employeeId": "e9",
+   "date": "2026-12-22",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s292",
+   "employeeId": "e9",
+   "date": "2026-12-25",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s293",
+   "employeeId": "e9",
+   "date": "2026-12-26",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s294",
+   "employeeId": "e9",
+   "date": "2026-12-27",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s295",
+   "employeeId": "e10",
+   "date": "2026-12-21",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s296",
+   "employeeId": "e10",
+   "date": "2026-12-22",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s297",
+   "employeeId": "e10",
+   "date": "2026-12-23",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s298",
+   "employeeId": "e10",
+   "date": "2026-12-26",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s299",
+   "employeeId": "e10",
+   "date": "2026-12-27",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s300",
+   "employeeId": "e11",
+   "date": "2026-12-21",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s301",
+   "employeeId": "e11",
+   "date": "2026-12-22",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s302",
+   "employeeId": "e11",
+   "date": "2026-12-23",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s303",
+   "employeeId": "e11",
+   "date": "2026-12-24",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s304",
+   "employeeId": "e11",
+   "date": "2026-12-27",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s305",
+   "employeeId": "e12",
+   "date": "2026-12-21",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s306",
+   "employeeId": "e12",
+   "date": "2026-12-22",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s307",
+   "employeeId": "e12",
+   "date": "2026-12-23",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s308",
+   "employeeId": "e12",
+   "date": "2026-12-24",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s309",
+   "employeeId": "e12",
+   "date": "2026-12-25",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s310",
+   "employeeId": "e13",
+   "date": "2026-12-22",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s311",
+   "employeeId": "e13",
+   "date": "2026-12-23",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s312",
+   "employeeId": "e13",
+   "date": "2026-12-24",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s313",
+   "employeeId": "e13",
+   "date": "2026-12-25",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s314",
+   "employeeId": "e13",
+   "date": "2026-12-26",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s315",
+   "employeeId": "e14",
+   "date": "2026-12-23",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p10",
+   "status": "Draft"
+  },
+  {
+   "id": "s316",
+   "employeeId": "e14",
+   "date": "2026-12-24",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s317",
+   "employeeId": "e14",
+   "date": "2026-12-25",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s318",
+   "employeeId": "e14",
+   "date": "2026-12-26",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p10",
+   "status": "Draft"
+  },
+  {
+   "id": "s319",
+   "employeeId": "e14",
+   "date": "2026-12-27",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s320",
+   "employeeId": "e15",
+   "date": "2026-12-21",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s321",
+   "employeeId": "e15",
+   "date": "2026-12-24",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s322",
+   "employeeId": "e15",
+   "date": "2026-12-25",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s323",
+   "employeeId": "e15",
+   "date": "2026-12-26",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Draft"
+  },
+  {
+   "id": "s324",
+   "employeeId": "e15",
+   "date": "2026-12-27",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s325",
+   "employeeId": "e16",
+   "date": "2026-12-21",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s326",
+   "employeeId": "e16",
+   "date": "2026-12-22",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s327",
+   "employeeId": "e16",
+   "date": "2026-12-23",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s328",
+   "employeeId": "e16",
+   "date": "2026-12-24",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s329",
+   "employeeId": "e16",
+   "date": "2026-12-25",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s330",
+   "employeeId": "e17",
+   "date": "2026-12-21",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s331",
+   "employeeId": "e17",
+   "date": "2026-12-22",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s332",
+   "employeeId": "e17",
+   "date": "2026-12-23",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s333",
+   "employeeId": "e17",
+   "date": "2026-12-26",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s334",
+   "employeeId": "e17",
+   "date": "2026-12-27",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s335",
+   "employeeId": "e18",
+   "date": "2026-12-21",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s336",
+   "employeeId": "e18",
+   "date": "2026-12-22",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s337",
+   "employeeId": "e18",
+   "date": "2026-12-23",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s338",
+   "employeeId": "e1",
+   "date": "2026-12-28",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s339",
+   "employeeId": "e1",
+   "date": "2026-12-29",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s340",
+   "employeeId": "e1",
+   "date": "2027-01-01",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s341",
+   "employeeId": "e1",
+   "date": "2027-01-02",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Draft"
+  },
+  {
+   "id": "s342",
+   "employeeId": "e1",
+   "date": "2027-01-03",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s343",
+   "employeeId": "e2",
+   "date": "2026-12-28",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s344",
+   "employeeId": "e2",
+   "date": "2026-12-29",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s345",
+   "employeeId": "e2",
+   "date": "2026-12-30",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s346",
+   "employeeId": "e2",
+   "date": "2027-01-02",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s347",
+   "employeeId": "e2",
+   "date": "2027-01-03",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s348",
+   "employeeId": "e3",
+   "date": "2026-12-28",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s349",
+   "employeeId": "e3",
+   "date": "2026-12-29",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s350",
+   "employeeId": "e3",
+   "date": "2026-12-30",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s351",
+   "employeeId": "e3",
+   "date": "2026-12-31",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s352",
+   "employeeId": "e3",
+   "date": "2027-01-03",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s353",
+   "employeeId": "e4",
+   "date": "2026-12-28",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s354",
+   "employeeId": "e4",
+   "date": "2026-12-29",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s355",
+   "employeeId": "e4",
+   "date": "2026-12-30",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s356",
+   "employeeId": "e4",
+   "date": "2026-12-31",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s357",
+   "employeeId": "e4",
+   "date": "2027-01-01",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s358",
+   "employeeId": "e5",
+   "date": "2026-12-29",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s359",
+   "employeeId": "e5",
+   "date": "2026-12-30",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s360",
+   "employeeId": "e5",
+   "date": "2026-12-31",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s361",
+   "employeeId": "e5",
+   "date": "2027-01-01",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s362",
+   "employeeId": "e5",
+   "date": "2027-01-02",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s363",
+   "employeeId": "e6",
+   "date": "2026-12-30",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s364",
+   "employeeId": "e6",
+   "date": "2026-12-31",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s365",
+   "employeeId": "e6",
+   "date": "2027-01-01",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s366",
+   "employeeId": "e7",
+   "date": "2026-12-28",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s367",
+   "employeeId": "e7",
+   "date": "2026-12-31",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s368",
+   "employeeId": "e7",
+   "date": "2027-01-01",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s369",
+   "employeeId": "e7",
+   "date": "2027-01-02",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s370",
+   "employeeId": "e7",
+   "date": "2027-01-03",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s371",
+   "employeeId": "e8",
+   "date": "2026-12-28",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s372",
+   "employeeId": "e8",
+   "date": "2026-12-29",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s373",
+   "employeeId": "e8",
+   "date": "2026-12-30",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s374",
+   "employeeId": "e8",
+   "date": "2026-12-31",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s375",
+   "employeeId": "e8",
+   "date": "2027-01-01",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s376",
+   "employeeId": "e9",
+   "date": "2026-12-28",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s377",
+   "employeeId": "e9",
+   "date": "2026-12-29",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s378",
+   "employeeId": "e9",
+   "date": "2026-12-30",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s379",
+   "employeeId": "e9",
+   "date": "2027-01-02",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s380",
+   "employeeId": "e9",
+   "date": "2027-01-03",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s381",
+   "employeeId": "e10",
+   "date": "2026-12-28",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s382",
+   "employeeId": "e10",
+   "date": "2026-12-29",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s383",
+   "employeeId": "e10",
+   "date": "2026-12-30",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s384",
+   "employeeId": "e10",
+   "date": "2026-12-31",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s385",
+   "employeeId": "e10",
+   "date": "2027-01-03",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s386",
+   "employeeId": "e11",
+   "date": "2026-12-28",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s387",
+   "employeeId": "e11",
+   "date": "2026-12-29",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s388",
+   "employeeId": "e11",
+   "date": "2026-12-30",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s389",
+   "employeeId": "e11",
+   "date": "2026-12-31",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s390",
+   "employeeId": "e11",
+   "date": "2027-01-01",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s391",
+   "employeeId": "e12",
+   "date": "2026-12-29",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s392",
+   "employeeId": "e12",
+   "date": "2026-12-30",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s393",
+   "employeeId": "e12",
+   "date": "2026-12-31",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s394",
+   "employeeId": "e12",
+   "date": "2027-01-01",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s395",
+   "employeeId": "e12",
+   "date": "2027-01-02",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s396",
+   "employeeId": "e13",
+   "date": "2026-12-30",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s397",
+   "employeeId": "e13",
+   "date": "2026-12-31",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s398",
+   "employeeId": "e13",
+   "date": "2027-01-01",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s399",
+   "employeeId": "e13",
+   "date": "2027-01-02",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s400",
+   "employeeId": "e13",
+   "date": "2027-01-03",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s401",
+   "employeeId": "e14",
+   "date": "2026-12-28",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s402",
+   "employeeId": "e14",
+   "date": "2026-12-31",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s403",
+   "employeeId": "e14",
+   "date": "2027-01-01",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s404",
+   "employeeId": "e14",
+   "date": "2027-01-02",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p10",
+   "status": "Draft"
+  },
+  {
+   "id": "s405",
+   "employeeId": "e14",
+   "date": "2027-01-03",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s406",
+   "employeeId": "e15",
+   "date": "2026-12-28",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s407",
+   "employeeId": "e15",
+   "date": "2026-12-29",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s408",
+   "employeeId": "e15",
+   "date": "2027-01-01",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s409",
+   "employeeId": "e15",
+   "date": "2027-01-02",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Draft"
+  },
+  {
+   "id": "s410",
+   "employeeId": "e15",
+   "date": "2027-01-03",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s411",
+   "employeeId": "e16",
+   "date": "2026-12-28",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s412",
+   "employeeId": "e16",
+   "date": "2026-12-29",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s413",
+   "employeeId": "e16",
+   "date": "2026-12-30",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s414",
+   "employeeId": "e16",
+   "date": "2026-12-31",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s415",
+   "employeeId": "e16",
+   "date": "2027-01-01",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s416",
+   "employeeId": "e17",
+   "date": "2026-12-28",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s417",
+   "employeeId": "e17",
+   "date": "2026-12-29",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s418",
+   "employeeId": "e17",
+   "date": "2026-12-30",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s419",
+   "employeeId": "e17",
+   "date": "2026-12-31",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s420",
+   "employeeId": "e17",
+   "date": "2027-01-03",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s421",
+   "employeeId": "e18",
+   "date": "2026-12-28",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s422",
+   "employeeId": "e18",
+   "date": "2026-12-29",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s423",
+   "employeeId": "e18",
+   "date": "2026-12-30",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s424",
+   "employeeId": "e1",
+   "date": "2027-01-04",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s425",
+   "employeeId": "e1",
+   "date": "2027-01-05",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s426",
+   "employeeId": "e1",
+   "date": "2027-01-06",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Draft"
+  },
+  {
+   "id": "s427",
+   "employeeId": "e1",
+   "date": "2027-01-09",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Draft"
+  },
+  {
+   "id": "s428",
+   "employeeId": "e1",
+   "date": "2027-01-10",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s429",
+   "employeeId": "e2",
+   "date": "2027-01-04",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s430",
+   "employeeId": "e2",
+   "date": "2027-01-05",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s431",
+   "employeeId": "e2",
+   "date": "2027-01-06",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s432",
+   "employeeId": "e2",
+   "date": "2027-01-07",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s433",
+   "employeeId": "e2",
+   "date": "2027-01-10",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s434",
+   "employeeId": "e3",
+   "date": "2027-01-04",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s435",
+   "employeeId": "e3",
+   "date": "2027-01-05",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s436",
+   "employeeId": "e3",
+   "date": "2027-01-06",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s437",
+   "employeeId": "e3",
+   "date": "2027-01-07",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s438",
+   "employeeId": "e3",
+   "date": "2027-01-08",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s439",
+   "employeeId": "e4",
+   "date": "2027-01-05",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s440",
+   "employeeId": "e4",
+   "date": "2027-01-06",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s441",
+   "employeeId": "e4",
+   "date": "2027-01-07",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s442",
+   "employeeId": "e4",
+   "date": "2027-01-08",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s443",
+   "employeeId": "e4",
+   "date": "2027-01-09",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s444",
+   "employeeId": "e5",
+   "date": "2027-01-06",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s445",
+   "employeeId": "e5",
+   "date": "2027-01-07",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s446",
+   "employeeId": "e5",
+   "date": "2027-01-08",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s447",
+   "employeeId": "e5",
+   "date": "2027-01-09",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s448",
+   "employeeId": "e5",
+   "date": "2027-01-10",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s449",
+   "employeeId": "e6",
+   "date": "2027-01-04",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s450",
+   "employeeId": "e6",
+   "date": "2027-01-07",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s451",
+   "employeeId": "e6",
+   "date": "2027-01-08",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s452",
+   "employeeId": "e7",
+   "date": "2027-01-04",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s453",
+   "employeeId": "e7",
+   "date": "2027-01-05",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s454",
+   "employeeId": "e7",
+   "date": "2027-01-08",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s455",
+   "employeeId": "e7",
+   "date": "2027-01-09",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s456",
+   "employeeId": "e7",
+   "date": "2027-01-10",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s457",
+   "employeeId": "e8",
+   "date": "2027-01-04",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s458",
+   "employeeId": "e8",
+   "date": "2027-01-05",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s459",
+   "employeeId": "e8",
+   "date": "2027-01-06",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s460",
+   "employeeId": "e8",
+   "date": "2027-01-07",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s461",
+   "employeeId": "e8",
+   "date": "2027-01-08",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s462",
+   "employeeId": "e9",
+   "date": "2027-01-04",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s463",
+   "employeeId": "e9",
+   "date": "2027-01-05",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s464",
+   "employeeId": "e9",
+   "date": "2027-01-06",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s465",
+   "employeeId": "e9",
+   "date": "2027-01-07",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s466",
+   "employeeId": "e9",
+   "date": "2027-01-10",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p8",
+   "status": "Draft"
+  },
+  {
+   "id": "s467",
+   "employeeId": "e10",
+   "date": "2027-01-04",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s468",
+   "employeeId": "e10",
+   "date": "2027-01-05",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s469",
+   "employeeId": "e10",
+   "date": "2027-01-06",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s470",
+   "employeeId": "e10",
+   "date": "2027-01-07",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s471",
+   "employeeId": "e10",
+   "date": "2027-01-08",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s472",
+   "employeeId": "e11",
+   "date": "2027-01-05",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s473",
+   "employeeId": "e11",
+   "date": "2027-01-06",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s474",
+   "employeeId": "e11",
+   "date": "2027-01-07",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s475",
+   "employeeId": "e11",
+   "date": "2027-01-08",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s476",
+   "employeeId": "e11",
+   "date": "2027-01-09",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s477",
+   "employeeId": "e12",
+   "date": "2027-01-06",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s478",
+   "employeeId": "e12",
+   "date": "2027-01-07",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s479",
+   "employeeId": "e12",
+   "date": "2027-01-08",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s480",
+   "employeeId": "e12",
+   "date": "2027-01-09",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s481",
+   "employeeId": "e12",
+   "date": "2027-01-10",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s482",
+   "employeeId": "e13",
+   "date": "2027-01-04",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s483",
+   "employeeId": "e13",
+   "date": "2027-01-07",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s484",
+   "employeeId": "e13",
+   "date": "2027-01-08",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s485",
+   "employeeId": "e13",
+   "date": "2027-01-09",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft"
+  },
+  {
+   "id": "s486",
+   "employeeId": "e13",
+   "date": "2027-01-10",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s487",
+   "employeeId": "e14",
+   "date": "2027-01-04",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s488",
+   "employeeId": "e14",
+   "date": "2027-01-05",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s489",
+   "employeeId": "e14",
+   "date": "2027-01-08",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s490",
+   "employeeId": "e14",
+   "date": "2027-01-09",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p10",
+   "status": "Draft"
+  },
+  {
+   "id": "s491",
+   "employeeId": "e14",
+   "date": "2027-01-10",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s492",
+   "employeeId": "e15",
+   "date": "2027-01-04",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s493",
+   "employeeId": "e15",
+   "date": "2027-01-05",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s494",
+   "employeeId": "e15",
+   "date": "2027-01-06",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Draft"
+  },
+  {
+   "id": "s495",
+   "employeeId": "e15",
+   "date": "2027-01-09",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p3",
+   "status": "Draft"
+  },
+  {
+   "id": "s496",
+   "employeeId": "e15",
+   "date": "2027-01-10",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s497",
+   "employeeId": "e16",
+   "date": "2027-01-04",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s498",
+   "employeeId": "e16",
+   "date": "2027-01-05",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s499",
+   "employeeId": "e16",
+   "date": "2027-01-06",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p6",
+   "status": "Draft"
+  },
+  {
+   "id": "s500",
+   "employeeId": "e16",
+   "date": "2027-01-07",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s501",
+   "employeeId": "e16",
+   "date": "2027-01-08",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  },
+  {
+   "id": "s502",
+   "employeeId": "e17",
+   "date": "2027-01-04",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s503",
+   "employeeId": "e17",
+   "date": "2027-01-05",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s504",
+   "employeeId": "e17",
+   "date": "2027-01-06",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft"
+  },
+  {
+   "id": "s505",
+   "employeeId": "e17",
+   "date": "2027-01-07",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s506",
+   "employeeId": "e17",
+   "date": "2027-01-08",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b3",
+   "processId": "p7",
+   "status": "Draft"
+  },
+  {
+   "id": "s507",
+   "employeeId": "e18",
+   "date": "2027-01-05",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s508",
+   "employeeId": "e18",
+   "date": "2027-01-06",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s509",
+   "employeeId": "e18",
+   "date": "2027-01-07",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b4",
+   "processId": "p9",
+   "status": "Draft"
+  },
+  {
+   "id": "s510",
+   "employeeId": "e4",
+   "date": "2026-12-19",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft",
+   "note": "Added before unavailability was logged."
+  },
+  {
+   "id": "s511",
+   "employeeId": null,
+   "date": "2026-12-16",
+   "type": "Morning",
+   "start": "06:00",
+   "end": "14:00",
+   "brandId": "b1",
+   "processId": "p1",
+   "status": "Draft",
+   "note": "Released from Priya Raman (annual leave)."
+  },
+  {
+   "id": "s512",
+   "employeeId": null,
+   "date": "2026-12-17",
+   "type": "Evening",
+   "start": "14:00",
+   "end": "22:00",
+   "brandId": "b1",
+   "processId": "p2",
+   "status": "Draft"
+  },
+  {
+   "id": "s513",
+   "employeeId": null,
+   "date": "2026-12-18",
+   "type": "General",
+   "start": "09:00",
+   "end": "18:00",
+   "brandId": "b2",
+   "processId": "p4",
+   "status": "Draft",
+   "note": "Released from Aisha Patel (comp-off)."
+  },
+  {
+   "id": "s514",
+   "employeeId": null,
+   "date": "2026-12-20",
+   "type": "Night",
+   "start": "22:00",
+   "end": "06:00",
+   "brandId": "b2",
+   "processId": "p5",
+   "status": "Draft"
+  }
+ ],
+ "activity": [
+  {
+   "id": "a1",
+   "actor": "Jordan Ellis",
+   "action": "moved Evening shift for",
+   "target": "Omar Haddad to Thu, Dec 17",
+   "at": "12 min ago",
+   "kind": "shift"
+  },
+  {
+   "id": "a2",
+   "actor": "Marcus Chen",
+   "action": "requested sick leave for",
+   "target": "Thu, Dec 17",
+   "at": "1 h ago",
+   "kind": "leave"
+  },
+  {
+   "id": "a3",
+   "actor": "Elena Petrova",
+   "action": "approved comp-off for",
+   "target": "Aisha Patel",
+   "at": "3 h ago",
+   "kind": "leave"
+  },
+  {
+   "id": "a4",
+   "actor": "Jordan Ellis",
+   "action": "published roster",
+   "target": "v14 · Week of Dec 7",
+   "at": "Yesterday",
+   "kind": "publish"
+  },
+  {
+   "id": "a5",
+   "actor": "Priya Raman",
+   "action": "added process",
+   "target": "Billing → Northwind Telecom",
+   "at": "Yesterday",
+   "kind": "config"
+  },
+  {
+   "id": "a6",
+   "actor": "Elena Petrova",
+   "action": "onboarded",
+   "target": "Ethan Brooks to Card Services",
+   "at": "2 days ago",
+   "kind": "people"
+  }
+ ],
+ "versions": [
+  {
+   "id": "v15",
+   "version": "v15 (draft)",
+   "week": "2026-12-14",
+   "by": "Jordan Ellis",
+   "at": "Dec 15, 09:42",
+   "changes": 6,
+   "note": "Holiday-week rebalancing in progress"
+  },
+  {
+   "id": "v14",
+   "version": "v14",
+   "week": "2026-12-07",
+   "by": "Jordan Ellis",
+   "at": "Dec 14, 17:05",
+   "changes": 11,
+   "note": "Hana Sato sick cover, night rotation swap"
+  },
+  {
+   "id": "v13",
+   "version": "v13",
+   "week": "2026-11-30",
+   "by": "Elena Petrova",
+   "at": "Dec 6, 16:20",
+   "changes": 4,
+   "note": "Fraud Review weekend coverage"
+  },
+  {
+   "id": "v12",
+   "version": "v12",
+   "week": "2026-11-23",
+   "by": "Jordan Ellis",
+   "at": "Nov 29, 15:48",
+   "changes": 9,
+   "note": "Thanksgiving coverage plan"
+  }
+ ],
+ "auditLog": [
+  {
+   "at": "Dec 15, 09:42",
+   "actor": "Jordan Ellis",
+   "event": "Shift moved",
+   "detail": "Omar Haddad · Evening · Wed → Thu",
+   "ip": "10.4.18.22"
+  },
+  {
+   "at": "Dec 15, 08:15",
+   "actor": "System",
+   "event": "Conflict detected",
+   "detail": "Daniel Okafor scheduled during unavailability (Dec 19)",
+   "ip": "—"
+  },
+  {
+   "at": "Dec 14, 17:05",
+   "actor": "Jordan Ellis",
+   "event": "Roster published",
+   "detail": "v14 · Week of Dec 7 · 11 changes",
+   "ip": "10.4.18.22"
+  },
+  {
+   "at": "Dec 14, 11:30",
+   "actor": "Elena Petrova",
+   "event": "Leave rejected",
+   "detail": "Ethan Brooks · Annual · Dec 12",
+   "ip": "10.4.22.9"
+  },
+  {
+   "at": "Dec 13, 16:02",
+   "actor": "Priya Raman",
+   "event": "Process created",
+   "detail": "Billing under Northwind Telecom",
+   "ip": "10.4.18.41"
+  },
+  {
+   "at": "Dec 12, 10:11",
+   "actor": "Elena Petrova",
+   "event": "Role changed",
+   "detail": "Ravi Kumar → Quality Analyst",
+   "ip": "10.4.22.9"
+  },
+  {
+   "at": "Dec 11, 09:00",
+   "actor": "System",
+   "event": "Timesheets locked",
+   "detail": "Pay period Nov 24 – Dec 7",
+   "ip": "—"
+  }
+ ]
+}
